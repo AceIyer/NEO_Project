@@ -1,0 +1,69 @@
+[
+    {
+        "timestamp": "2026-03-23 10:57:59",
+        "note": "the Julian_dates.cpp is important as it finds the [**get_Change_in_Time**](../Julian_dates.cpp#L87) that i then calculate using the epoch ([**get_Epoch**](../Julian_dates.cpp#L56)) function \n\nThen i need to make sure that all of this is in julian date format\n",
+        "files_modified": [
+            {
+                "file": "Julian_dates.cpp",
+                "functions": [
+                    {
+                        "name": "get_Current_Date",
+                        "line": 18
+                    },
+                    {
+                        "name": "calculate_Julian_Date",
+                        "line": 32
+                    },
+                    {
+                        "name": "get_Epoch",
+                        "line": 56
+                    },
+                    {
+                        "name": "get_Change_in_Time",
+                        "line": 87
+                    },
+                    {
+                        "name": "main",
+                        "line": 100
+                    }
+                ],
+                "classes": [
+                    {
+                        "name": "get_Current_Julian_Date",
+                        "line": 10
+                    }
+                ],
+                "structs": []
+            },
+            {
+                "file": "asteroid_info.cpp",
+                "functions": [
+                    {
+                        "name": "main",
+                        "line": 10
+                    }
+                ],
+                "classes": [],
+                "structs": []
+            },
+            {
+                "file": "main.js",
+                "functions": [],
+                "classes": [],
+                "structs": []
+            },
+            {
+                "file": "test_comet.js",
+                "functions": [],
+                "classes": [],
+                "structs": []
+            },
+            {
+                "file": "testing_asteroids.js",
+                "functions": [],
+                "classes": [],
+                "structs": []
+            }
+        ]
+    }
+]

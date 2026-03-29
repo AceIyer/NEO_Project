@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Emscripten",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/dylan/emsdk/upstream/emscripten/cache/sysroot/include"
+            ],
+            "defines": [
+                "__EMSCRIPTEN__",
+                "EMSCRIPTEN"
+            ],
+            "compilerPath": "/home/dylan/emsdk/upstream/emscripten/em++",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-clang-x64"
+        }
+    ],
+    "version": 4
+}
