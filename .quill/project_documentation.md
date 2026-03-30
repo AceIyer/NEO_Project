@@ -49,3 +49,23 @@ The main handiling is now complied using the emscripten complier not the gcc com
 ### `testcode.cpp`
 - Functions: main
 
+
+---
+## 2026-03-30 12:04:09
+Dev Notes:
+ 
+
+### `main.js`
+
+### `neo_sim.js`
+- Classes: ExitStatus, ExceptionInfo, LazyUint8Array, UnboundTypeError
+- Functions: constructor, constructor, set_type, get_type, set_destructor, get_destructor, set_caught, get_caught, set_rethrown, get_rethrown, init, set_adjusted_ptr, get_adjusted_ptr, init, shutdown, register, open, close, fsync, read, write, get_char, put_char, fsync, ioctl_tcgets, ioctl_tcsets, ioctl_tiocgwinsz, put_char, fsync, mount, createNode, getFileDataAsTypedArray, expandFileStorage, resizeFileStorage, getattr, setattr, lookup, mknod, rename, unlink, rmdir, readdir, symlink, readlink, read, write, llseek, mmap, msync, constructor, object, object, isRead, isWrite, isAppend, flags, flags, position, position, constructor, read, read, write, write, isFolder, isDevice, lookupPath, getPath, hashName, hashAddNode, hashRemoveNode, lookupNode, createNode, destroyNode, isRoot, isMountpoint, isFile, isDir, isLink, isChrdev, isBlkdev, isFIFO, isSocket, flagsToPermissionString, nodePermissions, mayLookup, mayCreate, mayDelete, mayOpen, checkOpExists, nextfd, getStreamChecked, createStream, closeStream, dupStream, doSetAttr, open, llseek, registerDevice, getMounts, syncfs, mount, unmount, lookup, mknod, statfs, statfsStream, statfsNode, create, mkdir, mkdirTree, mkdev, symlink, rename, rmdir, readdir, unlink, readlink, stat, fstat, lstat, doChmod, chmod, lchmod, fchmod, doChown, chown, lchown, fchown, doTruncate, truncate, ftruncate, utime, open, close, isClosed, llseek, read, write, mmap, msync, ioctl, readFile, writeFile, chdir, createDefaultDirectories, createDefaultDevices, createSpecialDirectories, mount, lookup, readdir, createStandardStreams, staticInit, init, quit, findObject, analyzePath, createPath, createFile, createDataFile, createDevice, open, close, read, write, forceLoadFile, createLazyFile, get, setDataGetter, cacheLength, length, chunkSize, calculateAt, writeStat, writeStatFs, doMsync, getStreamFromFD, getStr, constructor, constructor, fromWireType, toWireType, destructorFunction, destructorFunction
+
+### `positions.cpp`
+- Classes: get_Current_Julian_Date
+- Functions: get_Current_Date, calculate_Julian_Date, Deg_to_Rad, currentMeanAnomaly, EccentricAnomaly, CalcAsteroidPositions, initSim, updateAstPositions, getCurrentJD, getArrayPtr, EMSCRIPTEN_BINDINGS
+
+### `positions.js`
+- Classes: ExitStatus, ExceptionInfo, LazyUint8Array, UnboundTypeError
+- Functions: constructor, constructor, set_type, get_type, set_destructor, get_destructor, set_caught, get_caught, set_rethrown, get_rethrown, init, set_adjusted_ptr, get_adjusted_ptr, init, shutdown, register, open, close, fsync, read, write, get_char, put_char, fsync, ioctl_tcgets, ioctl_tcsets, ioctl_tiocgwinsz, put_char, fsync, mount, createNode, getFileDataAsTypedArray, expandFileStorage, resizeFileStorage, getattr, setattr, lookup, mknod, rename, unlink, rmdir, readdir, symlink, readlink, read, write, llseek, mmap, msync, constructor, object, object, isRead, isWrite, isAppend, flags, flags, position, position, constructor, read, read, write, write, isFolder, isDevice, lookupPath, getPath, hashName, hashAddNode, hashRemoveNode, lookupNode, createNode, destroyNode, isRoot, isMountpoint, isFile, isDir, isLink, isChrdev, isBlkdev, isFIFO, isSocket, flagsToPermissionString, nodePermissions, mayLookup, mayCreate, mayDelete, mayOpen, checkOpExists, nextfd, getStreamChecked, createStream, closeStream, dupStream, doSetAttr, open, llseek, registerDevice, getMounts, syncfs, mount, unmount, lookup, mknod, statfs, statfsStream, statfsNode, create, mkdir, mkdirTree, mkdev, symlink, rename, rmdir, readdir, unlink, readlink, stat, fstat, lstat, doChmod, chmod, lchmod, fchmod, doChown, chown, lchown, fchown, doTruncate, truncate, ftruncate, utime, open, close, isClosed, llseek, read, write, mmap, msync, ioctl, readFile, writeFile, chdir, createDefaultDirectories, createDefaultDevices, createSpecialDirectories, mount, lookup, readdir, createStandardStreams, staticInit, init, quit, findObject, analyzePath, createPath, createFile, createDataFile, createDevice, open, close, read, write, forceLoadFile, createLazyFile, get, setDataGetter, cacheLength, length, chunkSize, calculateAt, writeStat, writeStatFs, doMsync, getStreamFromFD, getStr, constructor, constructor, fromWireType, toWireType, destructorFunction, destructorFunction
+

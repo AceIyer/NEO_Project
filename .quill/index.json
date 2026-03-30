@@ -159,5 +159,1598 @@
                 ]
             }
         ]
+    },
+    {
+        "timestamp": "2026-03-30 12:04:09",
+        "note": "",
+        "files_modified": [
+            {
+                "file": "main.js",
+                "functions": [],
+                "classes": [],
+                "structs": []
+            },
+            {
+                "file": "neo_sim.js",
+                "functions": [
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_type",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_type",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_destructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_destructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_caught",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_caught",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_rethrown",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_rethrown",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_adjusted_ptr",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_adjusted_ptr",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "shutdown",
+                        "line": 1
+                    },
+                    {
+                        "name": "register",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "put_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tcgets",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tcsets",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tiocgwinsz",
+                        "line": 1
+                    },
+                    {
+                        "name": "put_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "createNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "getFileDataAsTypedArray",
+                        "line": 1
+                    },
+                    {
+                        "name": "expandFileStorage",
+                        "line": 1
+                    },
+                    {
+                        "name": "resizeFileStorage",
+                        "line": 1
+                    },
+                    {
+                        "name": "getattr",
+                        "line": 1
+                    },
+                    {
+                        "name": "setattr",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mknod",
+                        "line": 1
+                    },
+                    {
+                        "name": "rename",
+                        "line": 1
+                    },
+                    {
+                        "name": "unlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "rmdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "symlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "readlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "mmap",
+                        "line": 1
+                    },
+                    {
+                        "name": "msync",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "object",
+                        "line": 1
+                    },
+                    {
+                        "name": "object",
+                        "line": 1
+                    },
+                    {
+                        "name": "isRead",
+                        "line": 1
+                    },
+                    {
+                        "name": "isWrite",
+                        "line": 1
+                    },
+                    {
+                        "name": "isAppend",
+                        "line": 1
+                    },
+                    {
+                        "name": "flags",
+                        "line": 1
+                    },
+                    {
+                        "name": "flags",
+                        "line": 1
+                    },
+                    {
+                        "name": "position",
+                        "line": 1
+                    },
+                    {
+                        "name": "position",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFolder",
+                        "line": 1
+                    },
+                    {
+                        "name": "isDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookupPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "getPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashName",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashAddNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashRemoveNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookupNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "createNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "destroyNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "isRoot",
+                        "line": 1
+                    },
+                    {
+                        "name": "isMountpoint",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "isDir",
+                        "line": 1
+                    },
+                    {
+                        "name": "isLink",
+                        "line": 1
+                    },
+                    {
+                        "name": "isChrdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "isBlkdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFIFO",
+                        "line": 1
+                    },
+                    {
+                        "name": "isSocket",
+                        "line": 1
+                    },
+                    {
+                        "name": "flagsToPermissionString",
+                        "line": 1
+                    },
+                    {
+                        "name": "nodePermissions",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayLookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayCreate",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayDelete",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayOpen",
+                        "line": 1
+                    },
+                    {
+                        "name": "checkOpExists",
+                        "line": 1
+                    },
+                    {
+                        "name": "nextfd",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStreamChecked",
+                        "line": 1
+                    },
+                    {
+                        "name": "createStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "closeStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "dupStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "doSetAttr",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "registerDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "getMounts",
+                        "line": 1
+                    },
+                    {
+                        "name": "syncfs",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "unmount",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mknod",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfs",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfsStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfsNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "create",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdirTree",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "symlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "rename",
+                        "line": 1
+                    },
+                    {
+                        "name": "rmdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "unlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "readlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "stat",
+                        "line": 1
+                    },
+                    {
+                        "name": "fstat",
+                        "line": 1
+                    },
+                    {
+                        "name": "lstat",
+                        "line": 1
+                    },
+                    {
+                        "name": "doChmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "chmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "lchmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "fchmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "doChown",
+                        "line": 1
+                    },
+                    {
+                        "name": "chown",
+                        "line": 1
+                    },
+                    {
+                        "name": "lchown",
+                        "line": 1
+                    },
+                    {
+                        "name": "fchown",
+                        "line": 1
+                    },
+                    {
+                        "name": "doTruncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "truncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "ftruncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "utime",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "isClosed",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "mmap",
+                        "line": 1
+                    },
+                    {
+                        "name": "msync",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl",
+                        "line": 1
+                    },
+                    {
+                        "name": "readFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "chdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDefaultDirectories",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDefaultDevices",
+                        "line": 1
+                    },
+                    {
+                        "name": "createSpecialDirectories",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "createStandardStreams",
+                        "line": 1
+                    },
+                    {
+                        "name": "staticInit",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "quit",
+                        "line": 1
+                    },
+                    {
+                        "name": "findObject",
+                        "line": 1
+                    },
+                    {
+                        "name": "analyzePath",
+                        "line": 1
+                    },
+                    {
+                        "name": "createPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "createFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDataFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "forceLoadFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createLazyFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "get",
+                        "line": 1
+                    },
+                    {
+                        "name": "setDataGetter",
+                        "line": 1
+                    },
+                    {
+                        "name": "cacheLength",
+                        "line": 1
+                    },
+                    {
+                        "name": "length",
+                        "line": 1
+                    },
+                    {
+                        "name": "chunkSize",
+                        "line": 1
+                    },
+                    {
+                        "name": "calculateAt",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeStat",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeStatFs",
+                        "line": 1
+                    },
+                    {
+                        "name": "doMsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStreamFromFD",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStr",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "fromWireType",
+                        "line": 1
+                    },
+                    {
+                        "name": "toWireType",
+                        "line": 1
+                    },
+                    {
+                        "name": "destructorFunction",
+                        "line": 1
+                    },
+                    {
+                        "name": "destructorFunction",
+                        "line": 1
+                    }
+                ],
+                "classes": [
+                    {
+                        "name": "ExitStatus",
+                        "line": 1
+                    },
+                    {
+                        "name": "ExceptionInfo",
+                        "line": 1
+                    },
+                    {
+                        "name": "LazyUint8Array",
+                        "line": 1
+                    },
+                    {
+                        "name": "UnboundTypeError",
+                        "line": 1
+                    }
+                ],
+                "structs": []
+            },
+            {
+                "file": "positions.cpp",
+                "functions": [
+                    {
+                        "name": "get_Current_Date",
+                        "line": 34
+                    },
+                    {
+                        "name": "calculate_Julian_Date",
+                        "line": 48
+                    },
+                    {
+                        "name": "Deg_to_Rad",
+                        "line": 88
+                    },
+                    {
+                        "name": "currentMeanAnomaly",
+                        "line": 96
+                    },
+                    {
+                        "name": "EccentricAnomaly",
+                        "line": 102
+                    },
+                    {
+                        "name": "CalcAsteroidPositions",
+                        "line": 123
+                    },
+                    {
+                        "name": "initSim",
+                        "line": 145
+                    },
+                    {
+                        "name": "updateAstPositions",
+                        "line": 178
+                    },
+                    {
+                        "name": "getCurrentJD",
+                        "line": 215
+                    },
+                    {
+                        "name": "getArrayPtr",
+                        "line": 222
+                    },
+                    {
+                        "name": "EMSCRIPTEN_BINDINGS",
+                        "line": 226
+                    }
+                ],
+                "classes": [
+                    {
+                        "name": "get_Current_Julian_Date",
+                        "line": 26
+                    }
+                ],
+                "structs": [
+                    {
+                        "name": "AsteroidData",
+                        "line": 76
+                    }
+                ]
+            },
+            {
+                "file": "positions.js",
+                "functions": [
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_type",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_type",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_destructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_destructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_caught",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_caught",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_rethrown",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_rethrown",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "set_adjusted_ptr",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_adjusted_ptr",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "shutdown",
+                        "line": 1
+                    },
+                    {
+                        "name": "register",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "get_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "put_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tcgets",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tcsets",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl_tiocgwinsz",
+                        "line": 1
+                    },
+                    {
+                        "name": "put_char",
+                        "line": 1
+                    },
+                    {
+                        "name": "fsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "createNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "getFileDataAsTypedArray",
+                        "line": 1
+                    },
+                    {
+                        "name": "expandFileStorage",
+                        "line": 1
+                    },
+                    {
+                        "name": "resizeFileStorage",
+                        "line": 1
+                    },
+                    {
+                        "name": "getattr",
+                        "line": 1
+                    },
+                    {
+                        "name": "setattr",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mknod",
+                        "line": 1
+                    },
+                    {
+                        "name": "rename",
+                        "line": 1
+                    },
+                    {
+                        "name": "unlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "rmdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "symlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "readlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "mmap",
+                        "line": 1
+                    },
+                    {
+                        "name": "msync",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "object",
+                        "line": 1
+                    },
+                    {
+                        "name": "object",
+                        "line": 1
+                    },
+                    {
+                        "name": "isRead",
+                        "line": 1
+                    },
+                    {
+                        "name": "isWrite",
+                        "line": 1
+                    },
+                    {
+                        "name": "isAppend",
+                        "line": 1
+                    },
+                    {
+                        "name": "flags",
+                        "line": 1
+                    },
+                    {
+                        "name": "flags",
+                        "line": 1
+                    },
+                    {
+                        "name": "position",
+                        "line": 1
+                    },
+                    {
+                        "name": "position",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFolder",
+                        "line": 1
+                    },
+                    {
+                        "name": "isDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookupPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "getPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashName",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashAddNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "hashRemoveNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookupNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "createNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "destroyNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "isRoot",
+                        "line": 1
+                    },
+                    {
+                        "name": "isMountpoint",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "isDir",
+                        "line": 1
+                    },
+                    {
+                        "name": "isLink",
+                        "line": 1
+                    },
+                    {
+                        "name": "isChrdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "isBlkdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "isFIFO",
+                        "line": 1
+                    },
+                    {
+                        "name": "isSocket",
+                        "line": 1
+                    },
+                    {
+                        "name": "flagsToPermissionString",
+                        "line": 1
+                    },
+                    {
+                        "name": "nodePermissions",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayLookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayCreate",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayDelete",
+                        "line": 1
+                    },
+                    {
+                        "name": "mayOpen",
+                        "line": 1
+                    },
+                    {
+                        "name": "checkOpExists",
+                        "line": 1
+                    },
+                    {
+                        "name": "nextfd",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStreamChecked",
+                        "line": 1
+                    },
+                    {
+                        "name": "createStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "closeStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "dupStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "doSetAttr",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "registerDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "getMounts",
+                        "line": 1
+                    },
+                    {
+                        "name": "syncfs",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "unmount",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "mknod",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfs",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfsStream",
+                        "line": 1
+                    },
+                    {
+                        "name": "statfsNode",
+                        "line": 1
+                    },
+                    {
+                        "name": "create",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdirTree",
+                        "line": 1
+                    },
+                    {
+                        "name": "mkdev",
+                        "line": 1
+                    },
+                    {
+                        "name": "symlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "rename",
+                        "line": 1
+                    },
+                    {
+                        "name": "rmdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "unlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "readlink",
+                        "line": 1
+                    },
+                    {
+                        "name": "stat",
+                        "line": 1
+                    },
+                    {
+                        "name": "fstat",
+                        "line": 1
+                    },
+                    {
+                        "name": "lstat",
+                        "line": 1
+                    },
+                    {
+                        "name": "doChmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "chmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "lchmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "fchmod",
+                        "line": 1
+                    },
+                    {
+                        "name": "doChown",
+                        "line": 1
+                    },
+                    {
+                        "name": "chown",
+                        "line": 1
+                    },
+                    {
+                        "name": "lchown",
+                        "line": 1
+                    },
+                    {
+                        "name": "fchown",
+                        "line": 1
+                    },
+                    {
+                        "name": "doTruncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "truncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "ftruncate",
+                        "line": 1
+                    },
+                    {
+                        "name": "utime",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "isClosed",
+                        "line": 1
+                    },
+                    {
+                        "name": "llseek",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "mmap",
+                        "line": 1
+                    },
+                    {
+                        "name": "msync",
+                        "line": 1
+                    },
+                    {
+                        "name": "ioctl",
+                        "line": 1
+                    },
+                    {
+                        "name": "readFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "chdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDefaultDirectories",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDefaultDevices",
+                        "line": 1
+                    },
+                    {
+                        "name": "createSpecialDirectories",
+                        "line": 1
+                    },
+                    {
+                        "name": "mount",
+                        "line": 1
+                    },
+                    {
+                        "name": "lookup",
+                        "line": 1
+                    },
+                    {
+                        "name": "readdir",
+                        "line": 1
+                    },
+                    {
+                        "name": "createStandardStreams",
+                        "line": 1
+                    },
+                    {
+                        "name": "staticInit",
+                        "line": 1
+                    },
+                    {
+                        "name": "init",
+                        "line": 1
+                    },
+                    {
+                        "name": "quit",
+                        "line": 1
+                    },
+                    {
+                        "name": "findObject",
+                        "line": 1
+                    },
+                    {
+                        "name": "analyzePath",
+                        "line": 1
+                    },
+                    {
+                        "name": "createPath",
+                        "line": 1
+                    },
+                    {
+                        "name": "createFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDataFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createDevice",
+                        "line": 1
+                    },
+                    {
+                        "name": "open",
+                        "line": 1
+                    },
+                    {
+                        "name": "close",
+                        "line": 1
+                    },
+                    {
+                        "name": "read",
+                        "line": 1
+                    },
+                    {
+                        "name": "write",
+                        "line": 1
+                    },
+                    {
+                        "name": "forceLoadFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "createLazyFile",
+                        "line": 1
+                    },
+                    {
+                        "name": "get",
+                        "line": 1
+                    },
+                    {
+                        "name": "setDataGetter",
+                        "line": 1
+                    },
+                    {
+                        "name": "cacheLength",
+                        "line": 1
+                    },
+                    {
+                        "name": "length",
+                        "line": 1
+                    },
+                    {
+                        "name": "chunkSize",
+                        "line": 1
+                    },
+                    {
+                        "name": "calculateAt",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeStat",
+                        "line": 1
+                    },
+                    {
+                        "name": "writeStatFs",
+                        "line": 1
+                    },
+                    {
+                        "name": "doMsync",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStreamFromFD",
+                        "line": 1
+                    },
+                    {
+                        "name": "getStr",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "constructor",
+                        "line": 1
+                    },
+                    {
+                        "name": "fromWireType",
+                        "line": 1
+                    },
+                    {
+                        "name": "toWireType",
+                        "line": 1
+                    },
+                    {
+                        "name": "destructorFunction",
+                        "line": 1
+                    },
+                    {
+                        "name": "destructorFunction",
+                        "line": 1
+                    }
+                ],
+                "classes": [
+                    {
+                        "name": "ExitStatus",
+                        "line": 1
+                    },
+                    {
+                        "name": "ExceptionInfo",
+                        "line": 1
+                    },
+                    {
+                        "name": "LazyUint8Array",
+                        "line": 1
+                    },
+                    {
+                        "name": "UnboundTypeError",
+                        "line": 1
+                    }
+                ],
+                "structs": []
+            }
+        ]
     }
 ]
