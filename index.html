@@ -1,13 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>My first three.js app</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEO SIM | Orbital Mechanics</title>
     <style>
-      body { margin: 0; }
+        
+        body { 
+            margin: 0; 
+            background: #000; 
+            overflow: hidden; 
+            font-family: 'Courier New', Courier, monospace; 
+        }
+        
+        canvas { display: block; }
+
+        /* HUD Styling */
+        #ui-layer {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #00f2ff;
+            pointer-events: none;
+            text-shadow: 0 0 5px rgba(0, 242, 255, 0.5);
+            z-index: 5;
+        }
+
+        /* Hover Label*/
+        #asteroid-label {
+            position: absolute; 
+            display: none; 
+            background: rgba(0, 15, 30, 0.85); 
+            color: #00f2ff; 
+            border: 1px solid #00f2ff; 
+            padding: 8px; 
+            font-family: monospace; 
+            pointer-events: none; 
+            z-index: 10;
+            box-shadow: 0 0 10px rgba(0, 242, 255, 0.2);
+        }
+
+        #status { font-size: 11px; opacity: 0.8; margin-top: 5px; }
     </style>
-  </head>
-  <body>
-    <script type="module" src="/main.js"></script>
-  </body>
+</head>
+<body>
+
+    <div id="ui-layer">
+        <h2 style="margin:0; font-weight: normal;">NEO TRACKER v1.0</h2>
+        <div id="status">WASM CORE: ONLINE</div>
+    </div>
+
+    <div id="asteroid-label"></div>
+
+    <script src="neo_sim.js"></script>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.162.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.162.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module" src="main.js"></script>
+
+</body>
 </html>

@@ -13,6 +13,7 @@
 #include <emscripten/bind.h>
 #include <vector>
 #include <tuple>
+#include <cstdint>
 
 using namespace std;
 using namespace emscripten;
@@ -106,7 +107,7 @@ double EccentricAnomaly(double M, double e){
     // from example , initial guess E = M is usualyy a good starting point
     double E = M;
     double deltaE = 1.0;
-    int iterations = 100;
+    int iterations = 0;
 
     while(std::abs(deltaE) > tolerance && iterations < MaxIteraions){
         double fE = E - e * sin(E) - M;
@@ -190,19 +191,20 @@ void updateAstPositions(double currentJD){
         double n = Deg_to_Rad(ast.n);
 
         // get delta time
-        double deltaT = currentJD - Epoch;
+        double time_scale = 1000000.0;;  // this should now make the sim a lot slower
+        double deltaT = (currentJD - Epoch) * time_scale;
 
         // getting the current mean anomaly 
-        double Mcurr = currentMeanAnomaly(deltaT, Epoch, n);
+        double Mcurr = currentMeanAnomaly(deltaT, M, n);
         //getting Eccentric Anomaly
         double EccAnom = EccentricAnomaly(Mcurr, e);
 
         auto [X, Y, Z] = CalcAsteroidPositions(semiMajor, EccAnom, e, AoP, AscNode, incl);
         
         size_t idx = i *3;
-        asteroidPositions[idx] += X;
-        asteroidPositions[idx + 1] += Y;
-        asteroidPositions[idx + 2] += Z;
+        asteroidPositions[idx] = X;
+        asteroidPositions[idx + 1] = Y;
+        asteroidPositions[idx + 2] = Z;
 
         
     }
@@ -217,13 +219,13 @@ double getCurrentJD(){
 
 // Very important
 // this returns the memory address so that JS can see where all the asteroid positons are
-double* getArrayPtr() {
-    return asteroidPositions.data();
+uintptr_t getArrayPtr() {
+    return reinterpret_cast<uintptr_t>(asteroidPositions.data());
 }
 
 EMSCRIPTEN_BINDINGS(my_module){
     emscripten::function("getCurrentJD", &getCurrentJD);
     emscripten::function("initSim", &initSim);
     emscripten::function("updateAstPositions", &updateAstPositions);
-    emscripten::function("getArrayPtr", &getArrayPtr, emscripten::allow_raw_pointers());
+    emscripten::function("getArrayPtr", &getArrayPtr);
 }
